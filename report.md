@@ -3,7 +3,7 @@
 ## Design and Implement an E‑Commerce Platform Schema in MongoDB,  
 ## Use Aggregation Framework, and Optimize Query Performance
 
-**Student Name:** Sonam Tenzin`  
+**Student Name:** Sonam Tenzin  
 **Student ID:** 02230300  
 
 ---
@@ -116,7 +116,7 @@ Orders embed `items` with product details (including purchase price) and referen
 [
   { totalRevenue: 269.97, orderCount: 1, date: ISODate('2026-04-19T00:00:00.000Z') },
   { totalRevenue: 79.99,  orderCount: 1, date: ISODate('2026-04-20T00:00:00.000Z') }
-]```
+]
 ```
 
 ### 6.2 Query 2 – Top 5 Products by Revenue
